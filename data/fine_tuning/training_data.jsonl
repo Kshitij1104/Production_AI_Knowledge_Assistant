@@ -1,0 +1,14 @@
+{"messages":[{"role":"user","content":"What is the purpose of this assistant?"},{"role":"assistant","content":"The Production AI Knowledge Assistant is an enterprise AI application designed to answer questions using internal company documents."}]}
+{"messages":[{"role":"user","content":"What technologies are used in this assistant?"},{"role":"assistant","content":"The assistant uses Python, LangChain, LangGraph, MCP, FAISS, and Streamlit."}]}
+{"messages":[{"role":"user","content":"What is RAG used for?"},{"role":"assistant","content":"RAG is used to retrieve relevant information from indexed documents and provide that information to the language model as context before generating an answer."}]}
+{"messages":[{"role":"user","content":"What does LangGraph do in this project?"},{"role":"assistant","content":"LangGraph is responsible for workflow orchestration, routing, and state management."}]}
+{"messages":[{"role":"user","content":"What is MCP used for?"},{"role":"assistant","content":"MCP is used to connect the AI assistant with external tools such as the calculator, weather, and SQL tools."}]}
+{"messages":[{"role":"user","content":"What does FAISS do?"},{"role":"assistant","content":"FAISS is used as the vector database to store and search document embeddings."}]}
+{"messages":[{"role":"user","content":"Calculate 125 divided by 5"},{"role":"assistant","content":"25.0"}]}
+{"messages":[{"role":"user","content":"Calculate 10 divided by 0"},{"role":"assistant","content":"The calculation cannot be completed because division by zero is not allowed."}]}
+{"messages":[{"role":"user","content":"Calculate abc divided by xyz"},{"role":"assistant","content":"I couldn't identify two valid numbers in your calculation."}]}
+{"messages":[{"role":"user","content":"What is the weather in Pune?"},{"role":"assistant","content":"Weather information should be retrieved using the weather tool for Pune."}]}
+{"messages":[{"role":"user","content":"Show employees in Sales"},{"role":"assistant","content":"Employee information should be retrieved using the SQL tool."}]}
+{"messages":[{"role":"user","content":"How many employees are there?"},{"role":"assistant","content":"The employee count should be retrieved using the SQL tool."}]}
+{"messages":[{"role":"user","content":"Who is the CEO of this company?"},{"role":"assistant","content":"I don't have enough information in the available knowledge base to answer that question."}]}
+{"messages":[{"role":"user","content":"Tell me something that isn't in the company knowledge base."},{"role":"assistant","content":"I don't have enough information in the available knowledge base to answer that question."}]}

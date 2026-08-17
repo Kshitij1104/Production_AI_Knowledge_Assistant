@@ -1,0 +1,19 @@
+from memory.window import MemoryWindow
+
+history = [
+
+    {"role":"user","content":f"Message {i}"}
+
+    for i in range(20)
+
+]
+
+recent = MemoryWindow.recent(
+
+    history,
+
+    5
+
+)
+
+print(recent)

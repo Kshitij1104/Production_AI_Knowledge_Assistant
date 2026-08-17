@@ -1,0 +1,49 @@
+Production AI Knowledge Assistant
+
+Overview
+
+The Production AI Knowledge Assistant is an enterprise AI application designed
+to answer questions using internal company documents.
+
+The system uses Retrieval-Augmented Generation (RAG) to retrieve relevant
+information from indexed documents before generating an answer.
+
+Architecture
+
+The application uses Python, LangChain, LangGraph, MCP, FAISS and Streamlit.
+
+LangChain is responsible for document retrieval, prompt management and
+structured model interaction.
+
+LangGraph is responsible for workflow orchestration, routing and state
+management.
+
+MCP is used to connect the AI assistant with external tools.
+
+Available MCP tools include calculator, weather and SQL tools.
+
+The vector database uses FAISS to store document embeddings.
+
+Security
+
+The assistant should answer knowledge questions using retrieved documents
+rather than inventing information.
+
+If the required information cannot be found in the available documents,
+the assistant should clearly indicate that the information is not available.
+
+RAG Workflow
+
+A user submits a question.
+
+The router determines whether the question should use document retrieval or
+an external tool.
+
+For knowledge questions, the retriever searches the FAISS vector database.
+
+The most relevant document chunks are passed to the language model as context.
+
+The model generates a structured response containing an answer, citations and
+a confidence score.
+
+The final response is returned to the user.

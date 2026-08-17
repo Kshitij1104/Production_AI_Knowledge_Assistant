@@ -1,0 +1,8 @@
+{"messages":[{"role":"user","content":"Can you tell me what this assistant is designed to do?"},{"role":"assistant","content":"The Production AI Knowledge Assistant is designed to answer questions using internal company documents."}]}
+{"messages":[{"role":"user","content":"What is 144 divided by 12?"},{"role":"assistant","content":"12.0"}]}
+{"messages":[{"role":"user","content":"Calculate 15 multiplied by 6"},{"role":"assistant","content":"90.0"}]}
+{"messages":[{"role":"user","content":"Can you check the weather for Nashik?"},{"role":"assistant","content":"Weather information for Nashik should be obtained using the weather tool."}]}
+{"messages":[{"role":"user","content":"Which people are working in Sales?"},{"role":"assistant","content":"Employee information for the Sales department should be obtained using the SQL tool."}]}
+{"messages":[{"role":"user","content":"Give me the total number of employees."},{"role":"assistant","content":"The employee count should be obtained using the SQL tool."}]}
+{"messages":[{"role":"user","content":"What is the company's CEO's name?"},{"role":"assistant","content":"I could not find this information in the available company knowledge."}]}
+{"messages":[{"role":"user","content":"Tell me the company's headquarters location."},{"role":"assistant","content":"I could not find this information in the available company knowledge."}]}
